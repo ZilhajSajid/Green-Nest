@@ -1,11 +1,13 @@
 import React from "react";
 import { Link, useLoaderData } from "react-router";
+import Slider from "../Components/Slider";
 
 const Home = () => {
   const plants = useLoaderData();
 
   return (
     <div className="container mx-auto">
+      <Slider></Slider>
       <h1 className="text-3xl font-bold text-green-700 text-center mt-6">
         Top Rated Indoor Plants
       </h1>

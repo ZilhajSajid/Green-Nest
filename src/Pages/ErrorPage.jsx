@@ -6,7 +6,7 @@ const ErrorPage = () => {
   const error = useRouteError();
   return (
     <div className="flex flex-col items-center justify-center min-h-screen bg-green-50 text-center px-6">
-      {/* Cute Plant Illustration */}
+      
       <img
         src="https://i.ibb.co.com/27pGbgZh/Monstera-Deliciosa.jpg"
         alt="Plant Error"
