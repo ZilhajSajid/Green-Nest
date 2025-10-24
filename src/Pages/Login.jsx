@@ -1,11 +1,11 @@
-import React, { useContext, useState } from "react";
+import React, { use, useState } from "react";
 import { AuthContext } from "../Provider/AuthProvider";
 
 import { Link, useLocation, useNavigate } from "react-router";
 import toast from "react-hot-toast";
 
 const Login = () => {
-  const { loginUser, googleLogin, resetPassword } = useContext(AuthContext);
+  const { logInUser, googleSignIn, resetPassword } = use(AuthContext);
   const [showPassword, setShowPassword] = useState(false);
   const navigate = useNavigate();
   const location = useLocation();
@@ -17,7 +17,7 @@ const Login = () => {
     const password = e.target.password.value;
 
     try {
-      await loginUser(email, password);
+      await logInUser(email, password);
       toast.success("Logged in successfully!");
       navigate(from, { replace: true });
     } catch (err) {
@@ -27,14 +27,13 @@ const Login = () => {
 
   const handleGoogleLogin = async () => {
     try {
-      await googleLogin();
+      await googleSignIn();
       toast.success("Logged in with Google!");
       navigate(from, { replace: true });
     } catch (err) {
       toast.error(err.message);
     }
   };
-
   const handleForgotPassword = () => {
     const email = prompt("Enter your email for password reset:");
     if (!email) return;

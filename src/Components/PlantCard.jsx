@@ -6,7 +6,7 @@ const PlantCard = ({ plant }) => (
     <img
       src={plant.image}
       alt={plant.plantName}
-      className="h-48 w-full object-cover mb-2"
+      className="h-[350px] w-full object-cover mb-2"
     />
     <h3 className="font-semibold">{plant.plantName}</h3>
     <p>${plant.price}</p>

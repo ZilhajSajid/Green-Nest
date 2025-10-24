@@ -3,12 +3,12 @@ import {
   createUserWithEmailAndPassword,
   signInWithEmailAndPassword,
   onAuthStateChanged,
-  signOut,
   updateProfile,
   GoogleAuthProvider,
   signInWithPopup,
   sendPasswordResetEmail,
   getAuth,
+  signOut,
 } from "firebase/auth";
 import app from "../Firebase/firebase.config";
 
@@ -27,6 +27,10 @@ const AuthProvider = ({ children }) => {
   const logInUser = (email, password) => {
     setLoading(true);
     return signInWithEmailAndPassword(auth, email, password);
+  };
+  const googleProvider = new GoogleAuthProvider();
+  const googleSignIn = () => {
+    return signInWithPopup(auth, googleProvider);
   };
   const updateUser = (updatedData) => {
     return updateProfile(auth.currentUser, updatedData);
@@ -48,6 +52,7 @@ const AuthProvider = ({ children }) => {
     setUser,
     createUser,
     logInUser,
+    googleSignIn,
     logOut,
     loading,
     setLoading,

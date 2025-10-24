@@ -12,7 +12,11 @@ const Home = () => {
       <div className="grid md:grid-cols-3 gap-6 mt-8">
         {plants.map((plant) => (
           <div key={plant.plantId} className="p-4 border rounded-lg shadow">
-            <img src={plant.image} alt={plant.plantName} className="rounded" />
+            <img
+              src={plant.image}
+              alt={plant.plantName}
+              className="h-[350px] w-full object-cover mb-2 rounded"
+            />
             <h3 className="text-xl font-semibold mt-2">{plant.plantName}</h3>
             <p>💰 ${plant.price}</p>
             <p>⭐ {plant.rating}</p>

@@ -2,9 +2,19 @@ import React, { use } from "react";
 
 import { Link, NavLink } from "react-router";
 import { AuthContext } from "../Provider/AuthProvider";
+import toast from "react-hot-toast";
 
 const Navbar = () => {
-  const { user, logout } = use(AuthContext);
+  const { user, logOut } = use(AuthContext);
+  const handleLogout = () => {
+    logOut()
+      .then(() => {
+        toast("Logged Out Successfully!");
+      })
+      .catch((error) => {
+        console.log(error);
+      });
+  };
 
   return (
     <nav className="flex items-center justify-between p-4 shadow">
@@ -27,7 +37,9 @@ const Navbar = () => {
             />
             <div className="absolute right-0 mt-10 p-4 bg-white shadow rounded">
               <div>{user.displayName}</div>
-              <button onClick={() => logout()}>Logout</button>
+              <button className="btn btn-outline" onClick={handleLogout}>
+                Logout
+              </button>
             </div>
           </div>
         ) : (
