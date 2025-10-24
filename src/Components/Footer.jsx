@@ -1,5 +1,6 @@
 import { BiLogoInstagramAlt } from "react-icons/bi";
 import { FaFacebook, FaPinterest } from "react-icons/fa";
+import { Link } from "react-router";
 
 const Footer = () => (
   <footer className="bg-gray-100 p-6 mt-8">
@@ -10,9 +11,13 @@ const Footer = () => (
       </div>
       <div>
         <h5>Quick Links</h5>
-        <a href="/about">About</a>
-        <a href="/contact">Contact</a>
-        <a href="/policy">Privacy</a>
+        <Link className="mr-4" href="/about">
+          About
+        </Link>
+        <Link className="mr-4" href="/contact">
+          Contact
+        </Link>
+        <Link href="/policy">Privacy</Link>
       </div>
       <div>
         <h5>Follow</h5>
