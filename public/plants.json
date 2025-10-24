@@ -1,0 +1,74 @@
+[
+  {
+    "plantId": 1,
+    "plantName": "Snake Plant",
+    "category": "Air Purifier",
+    "price": 18,
+    "rating": 4.8,
+    "availableStock": 10,
+    "careLevel": "Easy",
+    "description": "A hardy plant that purifies indoor air and thrives in low light.",
+    "image": "https://i.ibb.co.com/ZznRJsJk/snake-plant-care-overview-1902772-04-d3990a1d0e1d4202a824e929abb12fc1-349b52d646f04f31962707a703b942.jpg",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 2,
+    "plantName": "ZZ Plant",
+    "category": "Low Light",
+    "price": 22,
+    "rating": 4.7,
+    "availableStock": 8,
+    "careLevel": "Easy",
+    "description": "A glossy-leaved plant that tolerates neglect and low light.",
+    "image": "https://i.ibb.co.com/ks7rCp5z/images.jpg",
+    "providerName": "Leaf & Co."
+  },
+  {
+    "plantId": 3,
+    "plantName": "Fiddle Leaf Fig",
+    "category": "Focal Plant",
+    "price": 55,
+    "rating": 4.4,
+    "availableStock": 4,
+    "careLevel": "Medium",
+    "description": "A statement tree with large, violin-shaped leaves; bright filtered light preferred.",
+    "image": "https://i.ibb.co.com/fG1p8D0t/downloadfig.jpg",
+    "providerName": "GreenHouse Studio"
+  },
+  {
+    "plantId": 4,
+    "plantName": "Pothos",
+    "category": "Trailing",
+    "price": 12,
+    "rating": 4.6,
+    "availableStock": 20,
+    "careLevel": "Easy",
+    "description": "Fast-growing trailing plant; perfect for shelves and hanging baskets.",
+    "image": "https://i.ibb.co.com/WLL9nPv/download-Pothos.jpg",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 5,
+    "plantName": "Peace Lily",
+    "category": "Flowering",
+    "price": 25,
+    "rating": 4.5,
+    "availableStock": 6,
+    "careLevel": "Medium",
+    "description": "Beautiful white blooms and air-cleaning properties; prefers regular watering.",
+    "image": "https://i.ibb.co.com/h1fNv7nD/downloa-Peace-Lilyd.jpg",
+    "providerName": "Bloom & Leaf"
+  },
+  {
+    "plantId": 6,
+    "plantName": "Monstera Deliciosa",
+    "category": "Tropical",
+    "price": 48,
+    "rating": 4.9,
+    "availableStock": 3,
+    "careLevel": "Medium",
+    "description": "Iconic split-leaf plant; thrives in bright indirect light and humidity.",
+    "image": "https://i.ibb.co.com/27pGbgZh/Monstera-Deliciosa.jpg",
+    "providerName": "Tropic Roots"
+  }
+]

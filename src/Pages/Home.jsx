@@ -1,0 +1,32 @@
+import React from "react";
+import { Link, useLoaderData } from "react-router";
+
+const Home = () => {
+  const plants = useLoaderData();
+
+  return (
+    <div className="container mx-auto">
+      <h1 className="text-3xl font-bold text-green-700 text-center mt-6">
+        Top Rated Indoor Plants
+      </h1>
+      <div className="grid md:grid-cols-3 gap-6 mt-8">
+        {plants.map((plant) => (
+          <div key={plant.plantId} className="p-4 border rounded-lg shadow">
+            <img src={plant.image} alt={plant.plantName} className="rounded" />
+            <h3 className="text-xl font-semibold mt-2">{plant.plantName}</h3>
+            <p>💰 ${plant.price}</p>
+            <p>⭐ {plant.rating}</p>
+            <Link
+              to={`/plant/${plant.plantId}`}
+              className="btn bg-green-600 text-white mt-3"
+            >
+              View Details
+            </Link>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default Home;
