@@ -3,6 +3,7 @@ import { AuthContext } from "../Provider/AuthProvider";
 
 import { Link, useLocation, useNavigate } from "react-router";
 import toast from "react-hot-toast";
+import { FcGoogle } from "react-icons/fc";
 
 const Login = () => {
   const { logInUser, googleSignIn, resetPassword } = use(AuthContext);
@@ -86,8 +87,9 @@ const Login = () => {
       <div className="mt-4 text-center">
         <button
           onClick={handleGoogleLogin}
-          className="bg-red-500 text-white p-2 rounded w-full"
+          className="btn  bg-base-100 justify-center join-item w-full"
         >
+          <FcGoogle />
           Sign in with Google
         </button>
       </div>
