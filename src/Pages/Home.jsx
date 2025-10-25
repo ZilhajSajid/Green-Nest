@@ -2,6 +2,8 @@ import React from "react";
 import { Link, useLoaderData } from "react-router";
 import Slider from "../Components/Slider";
 import PlantCareTips from "../Components/PlantsCareTips";
+import GreenExperts from "../Components/GreenExperts";
+import EcoDecorIdeas from "../Components/EcoDecorIdeas";
 
 const Home = () => {
   const plants = useLoaderData();
@@ -33,6 +35,8 @@ const Home = () => {
         ))}
       </div>
       <PlantCareTips></PlantCareTips>
+      <GreenExperts></GreenExperts>
+      <EcoDecorIdeas></EcoDecorIdeas>
     </div>
   );
 };
