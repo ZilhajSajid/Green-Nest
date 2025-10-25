@@ -4,6 +4,7 @@ import Slider from "../Components/Slider";
 import PlantCareTips from "../Components/PlantsCareTips";
 import GreenExperts from "../Components/GreenExperts";
 import EcoDecorIdeas from "../Components/EcoDecorIdeas";
+import PlantOfTheWeek from "../Components/PlantOfTheWeek";
 
 const Home = () => {
   const plants = useLoaderData();
@@ -26,7 +27,7 @@ const Home = () => {
             <p>💰 ${plant.price}</p>
             <p>⭐ {plant.rating}</p>
             <Link
-              to={`/plant/${plant.plantId}`}
+              to={`/plants/${plant.plantId}`}
               className="btn bg-green-600 text-white mt-3"
             >
               View Details
@@ -37,6 +38,7 @@ const Home = () => {
       <PlantCareTips></PlantCareTips>
       <GreenExperts></GreenExperts>
       <EcoDecorIdeas></EcoDecorIdeas>
+      <PlantOfTheWeek></PlantOfTheWeek>
     </div>
   );
 };

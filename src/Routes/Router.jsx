@@ -6,7 +6,12 @@ const PrivateRoute = ({ children }) => {
   const { user, loading } = useContext(AuthContext);
   const location = useLocation();
 
-  if (loading) return <p className="text-center mt-20">Loading...</p>;
+  if (loading)
+    return (
+      <p className="text-center mt-20">
+        <span className="loading loading-spinner text-success"></span>
+      </p>
+    );
 
   if (user) return children;
 

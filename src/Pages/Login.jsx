@@ -20,7 +20,7 @@ const Login = () => {
     try {
       await logInUser(email, password);
       toast.success("Logged in successfully!");
-      navigate(from, { replace: true });
+      navigate(from, { replace: true });;
     } catch (err) {
       toast.error(err.message);
     }

@@ -38,7 +38,7 @@ const router = createBrowserRouter([
         loader: () => fetch("/plants.json"),
       },
       {
-        path: "plant/:id",
+        path: "plants/:id",
         element: (
           <PrivateRoute>
             <PlantDetails />
