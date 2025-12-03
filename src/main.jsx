@@ -16,6 +16,7 @@ import Plants from "./Pages/Plants";
 import Register from "./Pages/Register";
 import { Toaster } from "react-hot-toast";
 import ErrorPage from "./Pages/ErrorPage";
+import About from "./Components/About";
 
 const router = createBrowserRouter([
   {
@@ -45,6 +46,10 @@ const router = createBrowserRouter([
           </PrivateRoute>
         ),
         loader: () => fetch("/plants.json"),
+      },
+      {
+        path: '/about',
+        element: <About></About>
       },
       { path: "login", element: <Login /> },
       { path: "register", element: <Register /> },
