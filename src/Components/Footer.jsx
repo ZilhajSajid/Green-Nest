@@ -17,7 +17,7 @@ const Footer = () => (
         <Link className="mr-4" to="https://www.facebook.com/mdzilhaj.sajid">
           Contact
         </Link>
-        <Link href="/policy">Privacy</Link>
+        <Link to="https://github.com/ZilhajSajid/Green-Nest">Privacy</Link>
       </div>
       <div>
         <h5>Follow</h5>
